@@ -1,0 +1,8 @@
+interface:
+  display_name: "小红书标题策划"
+  short_description: "提炼阿甜式小红书标题和话题"
+  brand_color: "#FF4F8B"
+  default_prompt: "Use $xhs-title-planner to turn this draft or outline into Xiaohongshu titles in A Tian's style."
+
+policy:
+  allow_implicit_invocation: true
